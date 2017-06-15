@@ -1,10 +1,10 @@
-## 注
+### 注
 .py：解题的代码
 <br>
 .ipnb：解题的代码+解析（跳转到nbviewer）
 <br>
 
-## Schedule
+### Schedule
 |  日期  |  题号  | 题目（.py）  |  题目（.ipnb）  |
 |:------:|:-----:|:----:|:------:|
 |2017-6-15 Thu|001| Two Sum|Two Sum|
