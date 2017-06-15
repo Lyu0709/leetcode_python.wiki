@@ -1,0 +1,1 @@
+leecode首刷，python新手。
