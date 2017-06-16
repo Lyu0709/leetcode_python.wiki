@@ -1,3 +1,6 @@
+### Python入门笔记
+[缩进，引用，属性和方法，引入，二元运算符，可变和不可变对象，标量类型](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/py/python_1.ipynb)
+
 ### 注：
 下表中两个不同的题目分别指：
 <br>
