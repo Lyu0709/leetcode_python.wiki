@@ -5,6 +5,14 @@
 |  日期  |  题号  | 题目解答       |  类型  | 难度 |
 |:------:|:-----:|:-------------:|:------:|:----:|
 |2017-6-15 Thu|[001](https://leetcode.com/problems/two-sum/#/description)| [Two Sum](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/001_Two_Sum.ipynb)|  | Easy |
+
 |2017-6-15 Thu|617| [Merge Two Binary Trees](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/001_Two_Sum.ipynb)| 树  | Easy |
-|2017-6-30 Fri|[461](https://leetcode.com/problems/hamming-distance/#/description)| [Hamming Distance](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/461_Hamming_Distance.ipynb) | 二进制 |  Easy |
+
+|2017-6-30 Fri|[461](https://leetcode.com/problems/hamming-distance/#/description)| [Hamming Distance](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/461_Hamming_Distance.ipynb) | 二进制 | Easy|
+
 |2017-6-30 Fri |[561](https://leetcode.com/problems/array-partition-i/#/description)| [Array Partition](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/561_Array_Partition.ipynb)| 排序 | Easy |
+
+|2017-6-30 Fri | 007 | [Reverse Integer](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/007_Reverse_Integer.ipynb) |   | Easy |
+
+
+
