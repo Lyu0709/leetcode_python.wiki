@@ -2,13 +2,13 @@
 [缩进，引用，属性和方法，引入，二元运算符，可变和不可变对象，标量类型](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/py/python_1.ipynb)
 
 ### Schedule
-|  日期  |  题号  | 题目解答       |  类型  | 难度 |
-|:------:|:-----:|:-------------:|:------:|:----:|
-|2017-6-15 Thu|[001](https://leetcode.com/problems/two-sum/#/description)| [Two Sum](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/001_Two_Sum.ipynb)|  | Easy |
-|2017-6-15 Thu|617| [Merge Two Binary Trees](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/001_Two_Sum.ipynb)| 树  | Easy |
-|2017-6-30 Fri|[461](https://leetcode.com/problems/hamming-distance/#/description)| [Hamming Distance](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/461_Hamming_Distance.ipynb) | 二进制 | Easy|
-|2017-6-30 Fri |[561](https://leetcode.com/problems/array-partition-i/#/description)| [Array Partition](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/561_Array_Partition.ipynb)| 排序 | Easy |
-|2017-6-30 Fri | 007 | [Reverse Integer](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/007_Reverse_Integer.ipynb) |   | Easy |
-|2017-7-01 Sat | [258](https://leetcode.com/problems/add-digits/#/description) |[Add Digits](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/258_Add_Digits.ipynb)| 数学 | Easy |
+| 序号 |  日期  |  题号  | 题目解答       |  类型  | 难度 |
+|:----:|:------:|:-----:|:-------------:|:------:|:----:|
+| 1 |2017-6-15 Thu|[001](https://leetcode.com/problems/two-sum/#/description)| [Two Sum](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/001_Two_Sum.ipynb)|  | Easy |
+| 2 |2017-6-15 Thu|617| [Merge Two Binary Trees](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/001_Two_Sum.ipynb)| 树  | Easy |
+| 3 |2017-6-30 Fri|[461](https://leetcode.com/problems/hamming-distance/#/description)| [Hamming Distance](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/461_Hamming_Distance.ipynb) | 二进制 | Easy|
+| 4 |2017-6-30 Fri |[561](https://leetcode.com/problems/array-partition-i/#/description)| [Array Partition](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/561_Array_Partition.ipynb)| 排序 | Easy |
+| 5 |2017-6-30 Fri | 007 | [Reverse Integer](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/007_Reverse_Integer.ipynb) |   | Easy |
+| 6 |2017-7-01 Sat | [258](https://leetcode.com/problems/add-digits/#/description) |[Add Digits](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/258_Add_Digits.ipynb)| 数学 | Easy |
 
 
