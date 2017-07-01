@@ -10,6 +10,6 @@
 | 4 |2017-6-30 Fri |[561](https://leetcode.com/problems/array-partition-i/#/description)| [Array Partition](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/561_Array_Partition.ipynb)| 排序 | Easy |
 | 5 |2017-6-30 Fri | 007 | [Reverse Integer](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/007_Reverse_Integer.ipynb) |   | Easy |
 | 6 |2017-7-01 Sat | [258](https://leetcode.com/problems/add-digits/#/description) |[Add Digits](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/258_Add_Digits.ipynb)| 数学 | Easy |
-| 7 |2017-7-01 Sat | [067](https://leetcode.com/problems/add-binary/#/description)| [Add Binary]()| str | Easy |
+| 7 |2017-7-01 Sat | [067](https://leetcode.com/problems/add-binary/#/description)| [Add Binary](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/067_Add_Binary.ipynb)| str | Easy |
 
 
