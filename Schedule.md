@@ -9,6 +9,6 @@
 |2017-6-30 Fri|[461](https://leetcode.com/problems/hamming-distance/#/description)| [Hamming Distance](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/461_Hamming_Distance.ipynb) | 二进制 | Easy|
 |2017-6-30 Fri |[561](https://leetcode.com/problems/array-partition-i/#/description)| [Array Partition](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/561_Array_Partition.ipynb)| 排序 | Easy |
 |2017-6-30 Fri | 007 | [Reverse Integer](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/007_Reverse_Integer.ipynb) |   | Easy |
-
+|2017-7-01 Sat | [258](https://leetcode.com/problems/add-digits/#/description) |[Add Digits](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/258_Add_Digits.ipynb)| 数学 | Easy |
 
 
