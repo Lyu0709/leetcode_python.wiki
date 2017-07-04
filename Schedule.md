@@ -17,4 +17,4 @@
 |11|2017-7-03 Mon|290| [Word Pattern](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/290_Word_Pattern.ipynb)| 字符串 | Easy|
 |12|2017-7-04 Tue|[202](https://leetcode.com/problems/happy-number/#/description)|[Happy Number](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/202_Happy_Number.ipynb)|字符串| Easy |
 |13|2017-7-04 Tue|[414](https://leetcode.com/problems/third-maximum-number/#/description)|[Third Maximum Number ](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/414_Third_Maximum_Number.ipynb)|排序|Easy|
-|13|2017-7-04 Tue|
+|14|2017-7-04 Tue|[268](https://leetcode.com/problems/missing-number/#/description)|[Missing Number](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/268_Missing_Number%20.ipynb)|集合|Easy|
