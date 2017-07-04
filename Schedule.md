@@ -15,3 +15,4 @@
 | 9 |2017-7-03 Mon | [283](https://leetcode.com/problems/move-zeroes/#/description) | [Move Zeroes](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/283_Move_Zeroes.ipynb) | 双指针| Easy |
 |10|2017-7-03 Mon|[412](https://leetcode.com/problems/fizz-buzz/#/description)|[Fizz Buzz](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/412_Fizz_Buzz.ipynb)|  |Easy|
 |11|2017-7-03 Mon|290| [Word Pattern](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/290_Word_Pattern.ipynb)| 字符串 | Easy|
+|12|2017-7-04 Tue|[290](https://leetcode.com/problems/word-pattern/#/description)|[Word Pattern](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/290_Word_Pattern.ipynb)| 字符串 | Easy |
