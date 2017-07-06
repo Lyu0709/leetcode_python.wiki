@@ -19,3 +19,4 @@
 |13|2017-7-04 Tue|[414](https://leetcode.com/problems/third-maximum-number/#/description)|[Third Maximum Number ](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/414_Third_Maximum_Number.ipynb)|排序|Easy|
 |14|2017-7-04 Tue|[268](https://leetcode.com/problems/missing-number/#/description)|[Missing Number](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/268_Missing_Number%20.ipynb)|集合|Easy|
 |15|2017-7-06 Thu|[035](https://leetcode.com/problems/search-insert-position/#/description)|[Search Insert Position ]()|排序|Easy|
+|16|2017-7-06 Thu|[070](https://leetcode.com/problems/climbing-stairs/#/description)|[Climbing Stairs]()|斐波那契|Easy|
