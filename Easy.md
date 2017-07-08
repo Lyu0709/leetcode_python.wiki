@@ -21,3 +21,4 @@
 |18|2017-7-08 Sat|[575](https://leetcode.com/problems/distribute-candies/#/description)|[ Distribute Candies ]()|集合|Easy|
 |19|2017-7-08 Sat|[500](https://leetcode.com/problems/keyboard-row/#/description)|[Keyboard Row]()|字符串|Easy|
 |20|2017-7-08 Sat|[058](https://leetcode.com/problems/length-of-last-word/#/description)|[Length of Last Word ]()|字符串|Easy|
+|21|2017-7-08 Sat|[141](https://leetcode.com/problems/linked-list-cycle/#/description)|[Linked List Cycle]()|Cycle detection|Easy|
