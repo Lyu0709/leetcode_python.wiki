@@ -18,8 +18,8 @@
 |15|2017-7-06 Thu|[035](https://leetcode.com/problems/search-insert-position/#/description)|[Search Insert Position ](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/035_Search_Insert_Position%20.ipynb)|排序|Easy|
 |16|2017-7-06 Thu|[070](https://leetcode.com/problems/climbing-stairs/#/description)|[Climbing Stairs](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/070_Climbing_Stairs.ipynb)|斐波那契|Easy|
 |17|2017-7-06 Thu|[389](https://leetcode.com/problems/find-the-difference/#/description)|[Find the Difference](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/389_Find_the_Difference%20.ipynb)|字符串|Easy|
-|18|2017-7-08 Sat|[575](https://leetcode.com/problems/distribute-candies/#/description)|[ Distribute Candies ]()|集合|Easy|
-|19|2017-7-08 Sat|[500](https://leetcode.com/problems/keyboard-row/#/description)|[Keyboard Row]()|字符串|Easy|
-|20|2017-7-08 Sat|[058](https://leetcode.com/problems/length-of-last-word/#/description)|[Length of Last Word ]()|字符串|Easy|
-|21|2017-7-08 Sat|[141](https://leetcode.com/problems/linked-list-cycle/#/description)|[Linked List Cycle]()|Cycle detection|Easy|
-|22|2017-7-08 Sat|[217](https://leetcode.com/problems/contains-duplicate/#/description)|[Contains Duplicate]()|集合|Easy|
+|18|2017-7-08 Sat|[575](https://leetcode.com/problems/distribute-candies/#/description)|[ Distribute Candies ](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/575_Distribute_Candies.ipynb)|集合|Easy|
+|19|2017-7-08 Sat|[500](https://leetcode.com/problems/keyboard-row/#/description)|[Keyboard Row](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/500_Keyboard_Row.ipynb)|字符串|Easy|
+|20|2017-7-08 Sat|[058](https://leetcode.com/problems/length-of-last-word/#/description)|[Length of Last Word ](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/058_Length_of_Last_Word.ipynb)|字符串|Easy|
+|21|2017-7-08 Sat|[141](https://leetcode.com/problems/linked-list-cycle/#/description)|[Linked List Cycle](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/141_Linked_List_Cycle.ipynb)|Cycle detection|Easy|
+|22|2017-7-08 Sat|[217](https://leetcode.com/problems/contains-duplicate/#/description)|[Contains Duplicate](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/217_Contains_Duplicate.ipynb)|集合|Easy|
