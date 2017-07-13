@@ -29,3 +29,4 @@
 |26|2017-7-11 Tue|[198](https://leetcode.com/problems/house-robber/#/description)|[House Robber](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/198_House_Robber.ipynb)|动态规划|Easy|
 |27|2017-7-12 Wed|[605](https://leetcode.com/problems/can-place-flowers/#/description)|[Can Place Flowers](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/605_Can_Place_Flowers.ipynb)|  |Easy|
 |28|2017-7-12 Wed|[204](https://leetcode.com/problems/count-primes/#/description)|[Count Primes](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/leecode/204_Count_Primes.ipynb)| |Easy|
+|29|2017-7-13 Thu|[520](https://leetcode.com/problems/detect-capital/#/description)|[Detect Capital]()|字符串|Easy|
