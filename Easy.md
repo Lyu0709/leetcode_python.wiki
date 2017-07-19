@@ -35,3 +35,4 @@
 |32|2017-7-17 Mon|[020](https://leetcode.com/problems/valid-parentheses/#/description)|[Valid Parentheses](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/020_Valid_Parentheses%20.ipynb)|字符串|Easy|
 |33|2017-7-17 Mon|[628](https://leetcode.com/problems/maximum-product-of-three-numbers/#/description)|[Maximum Product of Three Numbers](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/628_Maximum_Product_of_Three_Numbers.ipynb)|排序|Easy|
 |34|2017-7-17 Mon|[594](https://leetcode.com/problems/longest-harmonious-subsequence/#/description)|[Longest Harmonious Subsequence](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/594_Longest_Harmonious_Subsequence.ipynb)|数组|Easy|
+|35|2017-7-19 Wed|[401](https://leetcode.com/problems/binary-watch/#/description)|[Binary Watch](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/401_Binary_Watch%20.ipynb)|BackTracking|Easy|
