@@ -4,3 +4,4 @@
 |1|2017-7-18 Tue|[002](https://leetcode.com/problems/add-two-numbers/#/description)|[Add Two Numbers](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/002_Add_Two_Numbers%20.ipynb)|LinkedList|Medium|
 |2|2017-7-18 Tue|[011](https://leetcode.com/problems/container-with-most-water/#/description)|[Container With Most Water](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/011_Container_With_Most_Water%20.ipynb)|排序|Medium|
 |3|2017-7-18 Tue|[015](https://leetcode.com/problems/3sum/#/description)|[3Sum](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/015_3Sum.ipynb)|排序|Medium|
+|4|2017-7-31 Mon|[006](https://leetcode.com/problems/zigzag-conversion/description/)|[ZigZag Conversion](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/006_ZigZag_Conversion.ipynb)|排序|Medium|
