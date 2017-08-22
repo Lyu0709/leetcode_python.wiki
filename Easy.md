@@ -38,3 +38,4 @@
 |35|2017-7-19 Wed|[401](https://leetcode.com/problems/binary-watch/#/description)|[Binary Watch](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/401_Binary_Watch%20.ipynb)|BackTracking|Easy|
 |36|2017-8-21 Mon|[100](https://leetcode.com/problems/same-tree/description/)|[Same Tree](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/100_Same_Tree%20.ipynb)|树|Easy|
 |37|2017-8-21 Mon|[101](https://leetcode.com/problems/symmetric-tree/description/)|[Symmetric Tree](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/101_Symmetric_Tree%20.ipynb)|树|Easy|
+|38|2017-8-22 Tue|[104](https://leetcode.com/problems/maximum-depth-of-binary-tree/description/)|[Maximum Depth of Binary Tree](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_easy/104_Maximum_Depth_of_Binary_Tree.ipynb)|树|Easy|
