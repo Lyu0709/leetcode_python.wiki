@@ -10,3 +10,4 @@
 |7|2017-8-16 Wed|[033](https://leetcode.com/problems/search-in-rotated-sorted-array/description/)|[Search in Rotated Sorted Array ]()|查找|Medium|
 |8|2017-8-16 Wed|[024](https://leetcode.com/problems/swap-nodes-in-pairs/description/)|[Swap Nodes in Pairs](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/024_Swap_Nodes_in_Pairs.ipynb)|链表|Medium|
 |9|2017-8-17 Thu|[034](https://leetcode.com/problems/search-for-a-range/description/)|[Search for a Range](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/034_Search_for_a_Range.ipynb)|二分法|Medium|
+|10|2017-8-22 Tes|[039](https://leetcode.com/problems/combination-sum/description/)|[Combination Sum](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/039_Combination_Sum.ipynb)|BackTracking|Medium|
