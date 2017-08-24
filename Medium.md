@@ -12,3 +12,4 @@
 |9|2017-8-17 Thu|[034](https://leetcode.com/problems/search-for-a-range/description/)|[Search for a Range](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/034_Search_for_a_Range.ipynb)|二分法|Medium|
 |10|2017-8-22 Tue|[039](https://leetcode.com/problems/combination-sum/description/)|[Combination Sum](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/039_Combination_Sum.ipynb)|BackTracking|Medium|
 |11|2017-8-23 Wed|[048](https://leetcode.com/problems/rotate-image/description/)|[Rotate Image](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/048_Rotate_Image.ipynb)|Array|Medium|
+|12|2017-8-24 Thu|[017](https://leetcode.com/problems/letter-combinations-of-a-phone-number/description/)|[Letter Combinations of a Phone Number](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/017_Letter_Combinations_of_a_Phone_Number.ipynb)|动态规划|Medium|
