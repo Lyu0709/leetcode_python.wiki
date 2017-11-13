@@ -20,3 +20,4 @@
 |17|2017-8-29 Tue|[049](https://leetcode.com/problems/group-anagrams/description/)|[Group Anagrams](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/049_Group_Anagrams.ipynb)|字典|Medium|
 |18|2017-9-4 Mon|[054](https://leetcode.com/problems/spiral-matrix/description/)|[Spiral Matrix](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/054_Spiral_Matrix.ipynb)|数组|Medium|
 |19|2017-9-4 Mon|[059](https://leetcode.com/problems/spiral-matrix-ii/description/)|[Spiral Matrix II](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/059_Spiral_Matrix_II.ipynb)|数组|Medium|
+|20|2017-11-13 Mon|[094](https://leetcode.com/problems/binary-tree-inorder-traversal/description/)|[Binary Tree Inorder Traversal](http://nbviewer.jupyter.org/github/Lyu0709/leecode_python/blob/master/lc_medium/094_Binary_Tree_Inorder_Traversal.ipynb)|Tree|Medium|
